@@ -14,9 +14,6 @@ import {
   X,
   MessageSquare,
   Truck,
-  MapPin,
-  Wallet,
-  Route,
   Lock,
   Code2,
   Server,
@@ -62,46 +59,6 @@ const ImageCover = ({ src, alt }: { src: string; alt: string }) => (
     loading="lazy"
     className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
   />
-);
-
-// Rota Sul é um sistema privado de cliente: em vez de print, uma capa ilustrada.
-const RotaSulCover = () => (
-  <div className="relative h-full w-full overflow-hidden bg-[#0c1220]">
-    <div className="absolute inset-0 bg-grid opacity-40" />
-    <svg className="absolute inset-0 h-full w-full" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden>
-      <path d="M40 300 C 160 260, 180 140, 300 150 S 470 80, 600 60" fill="none" stroke="#38bdf8" strokeOpacity="0.55" strokeWidth="3" strokeDasharray="8 8" />
-      <circle cx="40" cy="300" r="7" fill="#38bdf8" />
-      <circle cx="300" cy="150" r="5" fill="#38bdf8" fillOpacity="0.7" />
-      <circle cx="600" cy="60" r="9" fill="#f59e0b" />
-      <circle cx="600" cy="60" r="20" fill="#f59e0b" fillOpacity="0.15" />
-    </svg>
-    <div className="absolute left-5 top-5 right-5 flex flex-wrap gap-2 sm:left-8 sm:top-8">
-      {[
-        { icon: <Route size={14} />, label: "Viagens" },
-        { icon: <MapPin size={14} />, label: "Rastreamento" },
-        { icon: <Wallet size={14} />, label: "Financeiro" },
-      ].map((c) => (
-        <span key={c.label} className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-white/5 px-2.5 py-1 text-xs text-slate-300 backdrop-blur">
-          {c.icon} {c.label}
-        </span>
-      ))}
-    </div>
-    <div className="absolute bottom-5 left-5 right-5 grid grid-cols-3 gap-2 sm:bottom-8 sm:left-8 sm:right-8 sm:gap-3">
-      {[
-        { k: "Entregas hoje", v: "48" },
-        { k: "Frota ativa", v: "12" },
-        { k: "A receber", v: "R$ 86k" },
-      ].map((s) => (
-        <div key={s.k} className="rounded-lg border border-white/10 bg-slate-950/70 p-2.5 backdrop-blur sm:p-3">
-          <p className="text-[10px] text-slate-500 sm:text-xs">{s.k}</p>
-          <p className="font-display text-base font-semibold text-white sm:text-lg">{s.v}</p>
-        </div>
-      ))}
-    </div>
-    <div className="absolute right-6 top-1/2 hidden -translate-y-1/2 rounded-2xl border border-white/10 bg-sky-500/10 p-4 text-sky-300 sm:block">
-      <Truck size={40} strokeWidth={1.5} />
-    </div>
-  </div>
 );
 
 const featured: Featured[] = [
@@ -162,11 +119,14 @@ const featured: Featured[] = [
       "Multiempresa com permissões e dados isolados por tenant",
       "Rastreamento ao vivo pelo celular do motorista e link público",
       "Financeiro com baixas, estornos e conciliação bancária",
-      "Testes automatizados e deploy contínuo no edge",
+      "Testes automatizados e deploy contínuo na Railway",
     ],
-    tech: ["Next.js", "React 19", "TypeScript", "Cloudflare Workers", "D1 / SQLite", "Drizzle ORM", "Better Auth", "Tailwind"],
-    note: "Sistema privado de cliente",
-    cover: <RotaSulCover />,
+    tech: ["Next.js", "React 19", "TypeScript", "Cloudflare Workers", "D1 / SQLite", "Drizzle ORM", "Better Auth", "Tailwind", "Railway"],
+    live: "https://rota-sul-production.up.railway.app",
+    liveLabel: "rota-sul-production.up.railway.app",
+    note: "Código proprietário",
+    logo: "/projects/rota-sul-logo.svg",
+    cover: <ImageCover src="/projects/rota-sul.webp" alt="Página inicial do Rota Sul" />,
   },
 ];
 
@@ -538,7 +498,7 @@ const Experience = () => {
       org: "Rota Sul",
       role: "Desenvolvedor full stack",
       period: "2026",
-      text: "Sistema de gestão para transportadoras: operação de viagens e entregas, CRM, financeiro, frota e rastreamento, publicado em Cloudflare Workers.",
+      text: "Sistema de gestão para transportadoras: operação de viagens e entregas, CRM, financeiro, frota e rastreamento, em produção na Railway.",
     },
     {
       icon: <Briefcase size={16} />,
