@@ -511,7 +511,7 @@ const Experience = () => {
       icon: <GraduationCap size={16} />,
       org: "IFSul — Instituto Federal Sul-rio-grandense",
       role: "Tecnólogo em Sistemas para Internet",
-      period: "2024 — 2028",
+      period: "2025 — 2028",
       text: "Desenvolvimento web, redes e arquitetura de sistemas para internet.",
     },
     {
