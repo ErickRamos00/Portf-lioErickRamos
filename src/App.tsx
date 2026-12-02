@@ -89,7 +89,7 @@ const featured: Featured[] = [
     name: "ClipsAi",
     tagline: "Cortes verticais com inteligência artificial",
     category: "SaaS · IA e vídeo",
-    role: "Desenvolvedor full stack (colaborador)",
+    role: "Co-criador e desenvolvedor full stack",
     year: "2026",
     description:
       "SaaS que transforma vídeos longos em cortes verticais prontos para Reels, TikTok e Shorts. A IA identifica os melhores trechos, enquadra e legenda automaticamente; o usuário ajusta tudo em um editor de vídeo no navegador. O processamento pesado roda em um worker com GPU que se atualiza sozinho a partir do site.",
@@ -111,7 +111,7 @@ const featured: Featured[] = [
     name: "Rota Sul",
     tagline: "Gestão completa para transportadoras",
     category: "Sistema web · Logística",
-    role: "Desenvolvedor full stack",
+    role: "Criador e desenvolvedor full stack",
     year: "2026",
     description:
       "Sistema de gestão para transportadoras de cargas e empresas de turismo e fretamento. Cobre a operação de ponta a ponta: planejamento de viagens, entregas com comprovante, CRM comercial, contas a pagar e a receber, manutenção de frota, abastecimentos e relatórios gerenciais, com dados isolados por empresa.",
@@ -489,14 +489,14 @@ const Experience = () => {
     {
       icon: <Briefcase size={16} />,
       org: "ClipsAi",
-      role: "Desenvolvedor full stack",
+      role: "Co-criador e desenvolvedor full stack",
       period: "2026 — atual",
       text: "SaaS de cortes de vídeo com IA. Desenvolvimento de funcionalidades do site, editor de vídeo e integração com o worker de processamento.",
     },
     {
       icon: <Briefcase size={16} />,
       org: "Rota Sul",
-      role: "Desenvolvedor full stack",
+      role: "Criador e desenvolvedor full stack",
       period: "2026",
       text: "Sistema de gestão para transportadoras: operação de viagens e entregas, CRM, financeiro, frota e rastreamento, em produção na Railway.",
     },
